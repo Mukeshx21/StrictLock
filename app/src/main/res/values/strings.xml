@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">StrictLock</string>
+    <string name="service_label">StrictLock Blocker</string>
+    <string name="service_description">Detects which app is open so StrictLock can block apps during your focus session. No data leaves your phone.</string>
+    <string name="locked_message">Focus session active. This app unlocks when the timer ends.</string>
+</resources>
